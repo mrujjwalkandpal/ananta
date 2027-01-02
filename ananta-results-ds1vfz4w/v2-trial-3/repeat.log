@@ -1,0 +1,23 @@
+========== ANANTA ==========
+Scanning: ./benchmark_data
+Files             : 10000
+Directories       : 0
+Symlinks          : 0
+Errors            : 0
+Total size        : 0 B
+Scan time         : 33.99ms
+Scan speed        : 294229.58 files/sec
+---------- DATABASE ----------
+index_read_bytes=0
+index_write_bytes=0
+Records processed : 10000
+Indexing time     : 213.25ms
+index_ns=213249438
+Indexing speed    : 46893.44 records/sec
+Avg. record time  : 21.32µs
+---------- SEARCH ----------
+Query: assign
+
+ Total Files Matched : 0
+read_bytes=0
+write_bytes=4096

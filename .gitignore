@@ -1,2 +1,5 @@
 /target
 /ananta.db*
+/benchmarks
+/benchmark_data
+/test_data
